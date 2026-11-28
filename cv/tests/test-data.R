@@ -8,7 +8,7 @@ read_yaml_file <- function(path) {
   yaml::read_yaml(path)
 }
 
-sections <- c("education", "awards", "research", "teaching", "reviewing", "skills")
+sections <- c("education", "awards", "research", "teaching", "coursework", "reviewing", "skills")
 
 # load_cv_data() below checks that the profile fields are present.
 for (section in sections) {
@@ -41,5 +41,6 @@ stopifnot(all(grepl(
 )))
 stopifnot(!anyDuplicated(cv$publications$id))
 stopifnot(!anyDuplicated(cv$presentations$id))
+stopifnot(all(cv$presentations$category %in% c("conference", "departmental")))
 
 cat("CV loader and entry mappings passed\n")

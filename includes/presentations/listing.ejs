@@ -22,11 +22,11 @@ const orderedItems = items.slice().sort(function(a, b) {
 
 <div class="publication-entry-body">
 <h3 class="presentation-title"><%- item.title %></h3>
-<p class="publication-venue"><em><%- item.venue %> · <%- item.location %></em></p>
+<p class="publication-venue"><% if (item.authors) { %><%- item.authors %> · <% } %><em><%- item.venue %> · <%- item.location %></em></p>
 
 <div class="publication-actions presentation-actions" aria-label="Presentation details for <%- item.title %>">
-<span class="presentation-type"><%- item.type %></span>
-<% if (item.slides) { %><a class="publication-action presentation-link-slides" href="<%= item.slides %>" target="_blank" rel="noopener"><i class="bi bi-file-earmark-slides" aria-hidden="true"></i><span>Slides</span></a><% } else { %><span class="presentation-slides-placeholder" aria-disabled="true"><i class="bi bi-file-earmark-slides" aria-hidden="true"></i><span>Slides forthcoming</span></span><% } %>
+<span class="presentation-type"><%- item.type %><% if (item.award) { %> · <%- item.award %><% } %></span>
+<% if (item.poster) { %><a class="publication-action presentation-link-poster" href="<%= item.poster %>" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i><span>Poster</span></a><% } else if (item.slides) { %><a class="publication-action presentation-link-slides" href="<%= item.slides %>" target="_blank" rel="noopener"><i class="bi bi-file-earmark-slides" aria-hidden="true"></i><span>Slides</span></a><% } else { %><span class="presentation-slides-placeholder" aria-disabled="true"><i class="bi bi-file-earmark-slides" aria-hidden="true"></i><span>Slides forthcoming</span></span><% } %>
 </div>
 </div>
 </div>

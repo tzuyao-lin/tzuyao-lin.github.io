@@ -1,22 +1,30 @@
 - id: kuleuven-statistics-for-psychologists-6-2026
   title: "Statistics for Psychologists, Part 6: Advanced Statistical Methods"
   institution: KU Leuven
-  semester: "2026"
+  semester: "Spring 2026"
+  details: |-
+    Led weekly R labs on structural equation modeling, multilevel modeling, and machine learning. Co-wrote course notes, wrote and graded exams, and tutored students.
 
 - id: psy7001-2020-2021
   title: Experimental Design
   code: PSY7001
   institution: National Taiwan University
-  semester: 2020--2021
+  semester: "Fall 2020, Fall 2021"
+  details: |-
+    Wrote and graded homework and exams; tutored students
 
 - id: psy1004-2020
   title: Statistics in Psychology and Education II
   code: PSY1004
   institution: National Taiwan University
-  semester: "2020"
+  semester: "Spring 2020"
+  details: |-
+    Led weekly R labs (advanced R, ANOVA, regression); wrote and graded homework and exams; tutored students
 
 - id: psy1003-2019
   title: Statistics in Psychology and Education I
   code: PSY1003
   institution: National Taiwan University
-  semester: "2019"
+  semester: "Fall 2019"
+  details: |-
+    Led weekly R labs (basic R, descriptive statistics, visualization, hypothesis testing); wrote and graded homework and exams; tutored students

@@ -19,20 +19,36 @@ cv <- load_cv_data("..")
 education_entries(cv$education)
 ```
 
-# Publications
+# First-Author Papers
 
 ```{r}
 #| vitae:
 #|   style: detailed
-publication_entries(cv$publications)
+publication_entries(dplyr::filter(cv$publications, startsWith(authors, "Lin, T.-Y.")))
 ```
 
-# Presentations
+# Additional Coauthored Papers
 
 ```{r}
 #| vitae:
 #|   style: detailed
-presentation_entries(cv$presentations)
+publication_entries(dplyr::filter(cv$publications, !startsWith(authors, "Lin, T.-Y.")))
+```
+
+# Conference Presentations
+
+```{r}
+#| vitae:
+#|   style: detailed
+presentation_entries(dplyr::filter(cv$presentations, category == "conference"))
+```
+
+# Departmental Presentations
+
+```{r}
+#| vitae:
+#|   style: detailed
+presentation_entries(dplyr::filter(cv$presentations, category == "departmental"))
 ```
 
 # Peer Review
@@ -43,20 +59,20 @@ presentation_entries(cv$presentations)
 reviewing_entries(cv$reviewing)
 ```
 
+# Teaching Assistant Experience
+
+```{r}
+#| vitae:
+#|   style: detailed
+teaching_entries(cv$teaching)
+```
+
 # Awards
 
 ```{r}
 #| vitae:
 #|   style: detailed
 award_entries(cv$awards)
-```
-
-# Skills
-
-```{r}
-#| vitae:
-#|   style: detailed
-skill_entries(cv$skills)
 ```
 
 # Earlier Research Experience
@@ -67,10 +83,18 @@ skill_entries(cv$skills)
 research_entries(cv$research)
 ```
 
-# Teaching Assistant Experience
+# Skills
 
 ```{r}
 #| vitae:
 #|   style: detailed
-teaching_entries(cv$teaching)
+skill_entries(cv$skills)
+```
+
+# Statistics and Modeling Coursework
+
+```{r}
+#| vitae:
+#|   style: brief
+coursework_entries(cv$coursework)
 ```

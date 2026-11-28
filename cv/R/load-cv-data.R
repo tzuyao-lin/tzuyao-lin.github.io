@@ -61,6 +61,10 @@ load_cv_data <- function(repo_root = "..") {
       file.path(cv_dir, "teaching.yml"),
       c("id", "title", "institution", "semester")
     ),
+    coursework = read_record_file(
+      file.path(cv_dir, "coursework.yml"),
+      c("id", "title", "institution")
+    ),
     reviewing = read_record_file(
       file.path(cv_dir, "reviewing.yml"),
       c("id", "journal", "date")
@@ -75,7 +79,7 @@ load_cv_data <- function(repo_root = "..") {
     ),
     presentations = read_record_file(
       file.path(repo_root, "data", "presentations.yml"),
-      c("id", "date", "title", "venue", "location", "type")
+      c("id", "date", "title", "venue", "location", "type", "category")
     )
   )
 }
@@ -86,17 +90,19 @@ as_text <- function(x, n) {
 
 span <- function(start, end) paste0(start, "--", end)
 
+# Vitae wraps `why` in one \item; close and reopen it to get one bullet per line.
+bullet_lines <- function(x) {
+  gsub("\n", "`}\\item {`{=latex}", as_text(x, length(x)), fixed = TRUE)
+}
+
 education_entries <- function(x) {
   dplyr::transmute(
     x,
     what = degree,
     with = institution,
     when = span(start_date, end_date),
-    where = location,
-    # Vitae wraps `why` in one \item; close and reopen it to get one bullet per line.
-    why = gsub(
-      "\n", "`}\\item {`{=latex}", as_text(details, dplyr::n()), fixed = TRUE
-    )
+    where = gsub("\n", "`\\newline{}`{=latex}", location, fixed = TRUE),
+    why = bullet_lines(details)
   )
 }
 
@@ -117,12 +123,16 @@ publication_entries <- function(x) {
 }
 
 presentation_entries <- function(x) {
+  poster <- as_text(x$poster, nrow(x))
+  authors <- as_text(x$authors, nrow(x))
+  award <- as_text(x$award, nrow(x))
   tibble::tibble(
-    what = x$venue,
-    with = x$title,
+    what = ifelse(nzchar(authors), paste(authors, x$venue, sep = " · "), x$venue),
+    with = ifelse(nzchar(poster), paste0("[", x$title, "](", poster, ")"), x$title),
     when = format(as.Date(x$date), "%b %Y"),
     where = x$location,
-    why = ifelse(x$type == "Oral presentation", "", x$type)
+    why = ifelse(nzchar(award), paste(x$type, award, sep = " · "),
+                 ifelse(x$type == "Oral presentation", "", x$type))
   )
 }
 
@@ -152,7 +162,19 @@ teaching_entries <- function(x) {
     x,
     what = institution,
     with = title,
-    when = as.character(semester)
+    when = as.character(semester),
+    why = bullet_lines(details)
+  )
+}
+
+coursework_entries <- function(x) {
+  dplyr::transmute(
+    x,
+    what = ifelse(
+      nzchar(as_text(code, dplyr::n())), paste0(title, " (", code, ")"), title
+    ),
+    with = institution,
+    when = as_text(semester, dplyr::n())
   )
 }
 

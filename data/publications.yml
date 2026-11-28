@@ -12,6 +12,20 @@
       note = {Manuscript under review}
     }
 
+- id: chang-etal-bisection-hab
+  status: under-review
+  authors: "Chang, W.-C., Yang, H.-H., Lin, T.-Y., Tong, J. C. H., & Hsu, Y.-F."
+  title: "Bisection-based elicitation of indifference points: Simulation comparison and the halved method (HaB) as a monotonicity diagnostic"
+  venue: "Manuscript under review"
+  apa: "Chang, W.-C., Yang, H.-H., Lin, T.-Y., Tong, J. C. H., & Hsu, Y.-F. (2026). Bisection-based elicitation of indifference points: Simulation comparison and the halved method (HaB) as a monotonicity diagnostic [Manuscript submitted for publication]. Department of Psychology, National Taiwan University."
+  bibtex: |
+    @unpublished{chang2026bisection,
+      author = {Chang, Wei-Chen and Yang, Hau-Hung and Lin, Tzu-Yao and Tong, Jonathan C. H. and Hsu, Yung-Fong},
+      title = {Bisection-based elicitation of indifference points: Simulation comparison and the halved method ({HaB}) as a monotonicity diagnostic},
+      year = {2026},
+      note = {Manuscript submitted for publication}
+    }
+
 - id: nieh-lo-lin-screen-sleep-sweets
   status: under-review
   authors: "Nieh, H.-P., Lo, C., & Lin, T.-Y."
@@ -44,12 +58,12 @@
   year: 2026
   date: 2026-07-09
   authors: "Lin, T.-Y., Tuerlinckx, F., & Vanbelle, S."
-  title: "Single-Item Reliability for Intensive Longitudinal Data: A Three-Level Linear Mixed-Effect Autoregressive Modeling Approach"
-  venue: "Psychometrika"
+  title: "Single-item reliability for intensive longitudinal data: A three-level linear mixed-effect autoregressive modeling approach"
+  venue: "Psychometrika (online first)"
   doi: "10.1017/psy.2026.10133"
   abstract: |
     With the advancement of technology, intensive longitudinal data are increasingly collected to study dynamic psychological and physiological processes. This article introduces a three-level linear mixed-effects model that accounts for moments nested within days within persons and incorporates moment- and day-level autoregressive processes. The framework distinguishes between-person and within-person reliability and assesses measurement agreement across different time scales.
-  apa: "Lin, T.-Y., Tuerlinckx, F., & Vanbelle, S. (2026). Single-item reliability for intensive longitudinal data: A three-level linear mixed-effect autoregressive modeling approach. Psychometrika. https://doi.org/10.1017/psy.2026.10133"
+  apa: "Lin, T.-Y., Tuerlinckx, F., & Vanbelle, S. (2026). Single-item reliability for intensive longitudinal data: A three-level linear mixed-effect autoregressive modeling approach. Psychometrika. Advance online publication. https://doi.org/10.1017/psy.2026.10133"
   bibtex: |
     @article{lin2026singleitem,
       author = {Lin, Tzu-Yao and Tuerlinckx, Francis and Vanbelle, Sophie},
@@ -129,12 +143,12 @@
   year: 2025
   authors: "Lin, T.-Y., Tuerlinckx, F., & Vanbelle, S."
   title: "Reliability for multilevel data: A correlation approach"
-  venue: "Psychological Methods"
+  venue: "Psychological Methods (online first)"
   doi: "10.1037/met0000738"
   post: "posts/20261102_multilevel-reliability/"
   abstract: |
     This article proposes reliability coefficients for multilevel data based on the expected correlation between repeated measurements. The approach is compared with existing generalizability-theory definitions across common nested designs, clarifying why competing definitions can produce inconsistent cluster-level reliability estimates.
-  apa: "Lin, T.-Y., Tuerlinckx, F., & Vanbelle, S. (2025). Reliability for multilevel data: A correlation approach. Psychological Methods. https://doi.org/10.1037/met0000738"
+  apa: "Lin, T.-Y., Tuerlinckx, F., & Vanbelle, S. (2025). Reliability for multilevel data: A correlation approach. Psychological Methods. Advance online publication. https://doi.org/10.1037/met0000738"
   bibtex: |
     @article{lin2025multilevel,
       author = {Lin, Tzu-Yao and Tuerlinckx, Francis and Vanbelle, Sophie},

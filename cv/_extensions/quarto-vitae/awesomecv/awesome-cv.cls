@@ -240,10 +240,12 @@
 \newcommand*{\subdescriptionstyle}[1]{{\fontsize{8pt}{1em}\bodyfontlight\upshape\color{text} #1}}
 
 % For elements of honor
-\newcommand*{\honortitlestyle}[1]{{\fontsize{9pt}{1em}\bodyfont\color{graytext} #1}}
-\newcommand*{\honorpositionstyle}[1]{{\fontsize{9pt}{1em}\bodyfont\bfseries\color{darktext} #1}}
-\newcommand*{\honordatestyle}[1]{{\fontsize{9pt}{1em}\bodyfont\color{graytext} #1}}
-\newcommand*{\honorlocationstyle}[1]{{\fontsize{9pt}{1em}\bodyfontlight\slshape\color{awesome} #1}}
+% LOCAL: upstream sets these at 9pt with a gray upright date. Match the
+% detailed entries instead: 10pt text and a slanted date.
+\newcommand*{\honortitlestyle}[1]{{\fontsize{10pt}{1.25em}\bodyfont\color{text} #1}}
+\newcommand*{\honorpositionstyle}[1]{{\fontsize{10pt}{1.25em}\bodyfont\bfseries\color{darktext} #1}}
+\newcommand*{\honordatestyle}[1]{{\fontsize{10pt}{1.25em}\bodyfont\slshape\color{text} #1}}
+\newcommand*{\honorlocationstyle}[1]{{\fontsize{10pt}{1.25em}\bodyfont\slshape\color{awesome} #1}}
 
 % For elements of skill
 \newcommand*{\skilltypestyle}[1]{{\fontsize{10pt}{1em}\bodyfont\bfseries\color{darktext} #1}}
@@ -839,11 +841,16 @@
 % Define an environment for cvhonor
 \newenvironment{cvhonors}{%
   \vspace{\acvSectionContentTopSkip}
-  \vspace{-2mm}
   \begin{center}
+    % Match the heading gap and row spacing used by detailed entries.
+    \vspace{1.5mm}
+    \renewcommand{\arraystretch}{1.2}
     \setlength\tabcolsep{0pt}
     \setlength{\extrarowheight}{0pt}
-    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} C{1.5cm} L{\textwidth - 4.0cm} R{2.5cm}}
+    % LOCAL: upstream puts the date in a left column and the location in a
+    % right one. Put the date on the right, as in detailed entries, and append
+    % the location (if any) to the text.
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} L{\textwidth - 2.5cm} R{2.5cm}}
 }{%
     \end{tabular*}
   \end{center}
@@ -851,7 +858,7 @@
 % Define a line of cv information(honor, award or something else)
 % Usage: \cvhonor{<position>}{<title>}{<location>}{<date>}
 \newcommand*{\cvhonor}[4]{%
-  \honordatestyle{#4} & \honorpositionstyle{#1}\ifempty{#2}{}{,} \honortitlestyle{#2} & \honorlocationstyle{#3} \\
+  \honorpositionstyle{#1}\ifempty{#2}{}{,} \honortitlestyle{#2}\ifempty{#3}{}{, \honorlocationstyle{#3}} & \honordatestyle{#4} \\
 }
 
 % Define an environment for cvskill
