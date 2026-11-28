@@ -148,7 +148,7 @@ expect_count "presentation entries" "//div[$(cls presentation-entry)]" "$present
 expect_count "presentations without their type in the action row" \
   "//div[$(cls presentation-entry)][not(.//div[$(cls presentation-actions)]//*[$(cls presentation-type)])]" 0
 expect_count "presentations without a slide link or placeholder" \
-  "//div[$(cls presentation-entry)][not(.//a[$(cls presentation-link-slides)] or .//span[$(cls presentation-slides-placeholder)][normalize-space(.)='Slides forthcoming'])]" 0
+  "//div[$(cls presentation-entry)][not(.//a[$(cls presentation-link-slides)] or .//a[$(cls presentation-link-poster)] or .//span[$(cls presentation-slides-placeholder)][normalize-space(.)='Slides forthcoming'])]" 0
 
 format_date() {
   awk -F- 'BEGIN { split("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec", m, " ") }

@@ -11,7 +11,7 @@ format:
     # Template default except bottom (1.8cm), trimmed to keep the CV at 3 pages.
     geometry:
       - left=1.5cm
-      - top= 1.0cm
+      - top= 1.5cm
       - right=1.5cm
       - bottom=1.5cm
       - footskip=.5cm

@@ -1,10 +1,13 @@
 - id: joint-phd-ku-leuven-maastricht
-  degree: Joint PhD candidate
+  degree: Joint PhD
   institution: KU Leuven and Maastricht University
-  location: Belgium and Netherlands
+  location: |-
+    Leuven, Belgium and
+    Maastricht, the Netherlands
   start_date: Oct 2022
   end_date: Apr 2027 (expected)
   details: |-
+    Develop correlation-based methods for defining and interpreting reliability and agreement in multilevel, longitudinal, and rater studies.
     KU Leuven: Research Group of Quantitative Psychology and Individual Differences; Supervisor: Prof. Francis Tuerlinckx
     Maastricht University: Department of Methodology and Statistics; Supervisor: Prof. Sophie Vanbelle
 
@@ -15,10 +18,11 @@
   start_date: Sep 2019
   end_date: Jun 2022
   details: |-
+    Extended cultural consensus theory to ordinal responses with a hierarchical Bayesian Luce–Krantz threshold model.
     Overall GPA: 4.02/4.30; Supervisor: Prof. Yung-Fong Hsu
 
 - id: ntu-bs-psychology-forestry
-  degree: "BS in Psychology. Minor: School of Forestry and Resource Conservation"
+  degree: "BS in Psychology, minor in Forestry"
   institution: National Taiwan University
   location: Taipei, Taiwan
   start_date: Sep 2014

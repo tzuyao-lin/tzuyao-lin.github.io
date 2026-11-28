@@ -1,20 +1,23 @@
 - id: okp-seminar-2026
+  category: departmental
   date: 2026-10-06
-  title: "Fixed Raters, Random Selection: A Correlation-Based Framework for Agreement ICCs in Two-Way Mixed-Effects Designs"
-  venue: "OKP Research Seminar, Research Group on Quantitative Psychology and Individual Differences"
+  title: "Fixed raters, random selection: A correlation-based framework for agreement ICCs in two-way mixed-effects designs"
+  venue: "Quantitative Psychology and Individual Differences Seminar, KU Leuven"
   location: "Leuven, Belgium"
   type: "Oral presentation"
   slides: assets/slides/OKP_20261006_Agreement%20ICC.pdf
 
 - id: maastricht-colloquia-2026
+  category: departmental
   date: 2026-10-05
-  title: "Fixed Raters, Random Selection: A Correlation-Based Framework for Agreement ICCs in Two-Way Mixed-Effects Designs"
-  venue: "Colloquia Methodology and Statistics, Department of Methodology and Statistics"
-  location: "Maastricht, Netherlands"
+  title: "Fixed raters, random selection: A correlation-based framework for agreement ICCs in two-way mixed-effects designs"
+  venue: "Methodology and Statistics Colloquium, Maastricht University"
+  location: "Maastricht, the Netherlands"
   type: "Oral presentation"
   slides: assets/slides/colloquium_20261005_Agreement%20ICC.pdf
 
 - id: imps-2026
+  category: conference
   date: 2026-07-22
   title: "Reliability for intensive longitudinal data: A three-level linear mixed-effect autoregressive modeling approach"
   venue: "IMPS 2026 Annual Meeting"
@@ -23,22 +26,25 @@
   slides: assets/slides/IMPS_20260722_Single-Item%20Reliability%20for%20Intensive%20Longitudinal%20Data.pdf
 
 - id: iops-winter-2025
+  category: conference
   date: 2025-12-05
   title: "Reliability for intensive longitudinal data"
   venue: "IOPS Winter Conference 2025"
-  location: "Utrecht, Netherlands"
+  location: "Utrecht, the Netherlands"
   type: "Oral presentation"
   slides: assets/slides/IOPS_20251205_Single-Item%20Reliability%20for%20Intensive%20Longitudinal%20Data.pdf
 
 - id: okp-seminar-2025
+  category: departmental
   date: 2025-09-30
   title: "Reliability for intensive longitudinal data"
-  venue: "OKP Research Seminar, Research Group on Quantitative Psychology and Individual Differences"
+  venue: "Quantitative Psychology and Individual Differences Seminar, KU Leuven"
   location: "Leuven, Belgium"
   type: "Oral presentation"
   slides: assets/slides/OKP_20250930_Reliability-for-multilevel-ILD.pdf
 
 - id: imps-2024
+  category: conference
   date: 2024-07-19
   title: "Reliability in intensive longitudinal studies: A state-space vs. linear mixed model approach"
   venue: "IMPS 2024 Annual Meeting"
@@ -47,14 +53,16 @@
   slides: assets/slides/IMPS_2024_Tuesday_NBD_Lin.pdf
 
 - id: okp-seminar-2024
+  category: departmental
   date: 2024-03-12
   title: "Reliability for multilevel data: A correlation approach"
-  venue: "OKP Research Seminar, Research Group on Quantitative Psychology and Individual Differences"
+  venue: "Quantitative Psychology and Individual Differences Seminar, KU Leuven"
   location: "Leuven, Belgium"
   type: "Oral presentation"
   slides: assets/slides/OKP_20240312_Reliability%20for%20multilevel%20data.pdf
 
 - id: leuven-statistics-day-2023
+  category: conference
   date: 2023-11-23
   title: "Reliability for multilevel data: A correlation approach"
   venue: "Leuven Statistics Day: Collaboration"
@@ -63,14 +71,16 @@
   slides: assets/slides/LSD_20231123_Reliability%20for%20multilevel%20data.pdf
 
 - id: mathpsych-2023
+  category: conference
   date: 2023-07-21
   title: "Incorporating the Luce–Krantz threshold model into the cultural consensus theory for ordinal categorical data: A simulation study"
   venue: "MathPsych/ICCM/EMPG 2023"
-  location: "Amsterdam, Netherlands"
+  location: "Amsterdam, the Netherlands"
   type: "Oral presentation"
   slides: assets/slides/MathPsych_20230719_GCLK.pdf
 
 - id: eam-2023
+  category: conference
   date: 2023-07-13
   title: "Reliability for multilevel data: A correlation approach"
   venue: "EAM 2023 Congress of Methodology"
@@ -79,9 +89,20 @@
   slides: assets/slides/EAM_20230713_Reliability%20for%20multilevel%20data.pdf
 
 - id: maastricht-colloquia-2023
+  category: departmental
   date: 2023-06-20
   title: "Reliability for multilevel data: A correlation approach"
-  venue: "Colloquia Methodology and Statistics, Department of Methodology and Statistics"
-  location: "Maastricht, Netherlands"
+  venue: "Methodology and Statistics Colloquium, Maastricht University"
+  location: "Maastricht, the Netherlands"
   type: "Oral presentation"
   slides: assets/slides/colloquium_20230620_Reliability%20for%20multilevel%20data.pdf
+
+- id: ntu-psychology-2020
+  category: departmental
+  date: 2020-11-18
+  title: "Incorporating threshold theory into the cultural consensus theory for ordinal categorical data: A simulation study"
+  venue: "The 8th Annual Academic Conference on Psychology at NTU"
+  location: "Taipei, Taiwan"
+  type: "Poster presentation"
+  award: "Outstanding Poster Award, third place"
+  poster: https://xup6y3ul6.github.io/GCLKmodel_poster/poster.pdf
