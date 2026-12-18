@@ -45,6 +45,9 @@ jobs:
       - name: Publication listing test
         run: SITE_DIR=docs bash tests/publication-listing.sh
 
+      - name: Sitemap canonical URL test
+        run: SITE_DIR=docs bash tests/sitemap-canonical.sh
+
   cv-pdf:
     name: CV PDF renders
     runs-on: ubuntu-latest
